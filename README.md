@@ -41,8 +41,7 @@
 | Repository | Focus | Description |
 | :--- | :--- | :--- |
 | [**`visual-causal-chain`**](https://github.com/YoimiyaLike0411/visual-causal-chain) | Multimodal · Causal AI | End-to-end two-stage framework for multi-step visual causal chain prediction from a single image |
-| [**`rlx_lmc`**](https://github.com/YoimiyaLike0411/rlx_lmc) | Embodied AI · MuJoCo | Language-conditioned tabletop grasping & sorting with Franka Panda, SAM3/VLM, and RGB-D closed-loop control |
-| [**`rlx_dex_grasp_ext`**](https://github.com/YoimiyaLike0411/rlx_dex_grasp_ext) | Embodied AI · Dexterous Hand | 16-DoF Allegro dexterous hand extension on Franka Panda for grasp synthesis and closed-loop evaluation |
+| [**`mujoco-language-grasp`**](https://github.com/YoimiyaLike0411/mujoco-language-grasp) | Embodied AI · MuJoCo | Language-conditioned tabletop grasping & sorting (Franka Panda + SAM3/VLM + RGB-D) with a 16-DoF Allegro dexterous hand extension |
 
 ---
 
