@@ -2,7 +2,7 @@
 
 # Hi, I'm YoimiyaLike0411 👋
 
-**AI Researcher & Developer — Multimodal Causal Reasoning · Vision-Language Models · Embodied AI & RL**
+**AI Researcher & Developer — Multimodal Causal Reasoning · Vision-Language Models · Embodied Manipulation**
 
 [![GitHub](https://img.shields.io/badge/GitHub-YoimiyaLike0411-181717?style=flat-square&logo=github)](https://github.com/YoimiyaLike0411)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -16,7 +16,7 @@
 ### Research & Engineering Interests
 
 - **Visual Causal Reasoning & Multimodal LLMs**: Bridging structured causal planning (VLM) with multi-step visual generation and counterfactual forecasting.
-- **Embodied AI & Reinforcement Learning**: Dexterous grasping, locomotion/manipulation control, and policy learning.
+- **Embodied AI & Robotic Manipulation**: Language-conditioned tabletop grasping, 16-DoF dexterous hand synthesis, and closed-loop MuJoCo simulation.
 - **Efficient Fine-Tuning & Evaluation**: QLoRA adaptation on consumer GPUs, dual-track human + VLM evaluation pipelines.
 
 ---
@@ -41,12 +41,12 @@
 | Repository | Focus | Description |
 | :--- | :--- | :--- |
 | [**`visual-causal-chain`**](https://github.com/YoimiyaLike0411/visual-causal-chain) | Multimodal · Causal AI | End-to-end two-stage framework for multi-step visual causal chain prediction from a single image |
-| [**`rlx_dex_grasp_ext`**](https://github.com/YoimiyaLike0411/rlx_dex_grasp_ext) | Embodied AI · RL | Dexterous grasping reinforcement learning extension |
-| [**`rlx_lmc`**](https://github.com/YoimiyaLike0411/rlx_lmc) | Reinforcement Learning | RL control & locomotion/manipulation experiments |
+| [**`rlx_lmc`**](https://github.com/YoimiyaLike0411/rlx_lmc) | Embodied AI · MuJoCo | Language-conditioned tabletop grasping & sorting with Franka Panda, SAM3/VLM, and RGB-D closed-loop control |
+| [**`rlx_dex_grasp_ext`**](https://github.com/YoimiyaLike0411/rlx_dex_grasp_ext) | Embodied AI · Dexterous Hand | 16-DoF Allegro dexterous hand extension on Franka Panda for grasp synthesis and closed-loop evaluation |
 
 ---
 
 ### Tech Stack
 
-- **Frameworks & ML**: `PyTorch` · `Transformers` · `Diffusers` · `PEFT / QLoRA` · `Qwen2-VL` · `FLUX.1-Kontext`
+- **Frameworks & ML**: `PyTorch` · `Transformers` · `Diffusers` · `PEFT / QLoRA` · `Qwen2-VL` · `MuJoCo`
 - **Languages & Tools**: `Python` · `Git` · `Linux` · `CUDA` · `Docker`
